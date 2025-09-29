@@ -1,0 +1,11 @@
+pluginManagement {
+    repositories {
+        // ЭТО КЛЮЧЕВОЙ РЕПОЗИТОРИЙ, ГДЕ НАХОДИТСЯ AGP!
+        google()
+        mavenCentral()
+        // Если вы используете локальные плагины, добавьте gradlePluginPortal()
+        // (но обычно он уже используется по умолчанию)
+    }
+}
+
+include ':app'
